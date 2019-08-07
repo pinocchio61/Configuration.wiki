@@ -7,7 +7,7 @@
 We use JIRA to manage the lifecycle of a specific change.
 ## Process
 See [CM Process](https://drive.google.com/file/d/1cTbtPpQnliOUVCUKy91B6Q_L0Ckg39fd/view?usp=sharing)
-![](https://github.com/pinocchio61/Configuration/blob/master/CM%20Process.png)
+![](https://raw.githubusercontent.com/wiki/pinocchio61/Configuration/images/CMProcess.png)
 1. Identify change: _requirements_, _technical/architecture_, management
 2. Classify the change into three categories:
     1. C1: Local functionality change or hotfix
@@ -32,7 +32,7 @@ We use git and github to manage our repositories.
 ## Process
 See [GitFlow](https://drive.google.com/file/d/1GUx6Hx_MhdA1VbTbZrPRAgRWSf692m35/view?usp=sharing).
 
-![](https://github.com/pinocchio61/Configuration/blob/master/PinocchioGitflow.png)
+![](https://raw.githubusercontent.com/wiki/pinocchio61/Configuration/images/PinocchioGitflow.png)
 
 1. Naming: 
     * feature branches: **feature-something**
